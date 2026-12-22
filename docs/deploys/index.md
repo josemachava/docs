@@ -38,7 +38,7 @@ Em **Settings**, na secção **Manual Deploy**, clica em **Deploy now**. O Wolke
 
 A página **Overview** lista todos os deploys, com o commit, a mensagem e a data.
 
-![Histórico com um deploy live e um deploy anterior com a opção rollback](../img/overview-deploys.png)
+![Histórico com um deploy live e um deploy anterior com a opção rollback](../img/overview-deploys.png){ width="612" loading="lazy" }
 
 | Estado | Significado |
 |---|---|

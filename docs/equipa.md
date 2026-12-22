@@ -9,7 +9,7 @@ Convida pessoas para cada aplicação e escolhe o que cada uma pode fazer.
 3. Escreve um ou mais emails. Usa Enter ou vírgula para separar.
 4. Escolhe o papel e confirma.
 
-![Janela de convite com os papéis Admin, Developer e Viewer](img/convidar.png)
+![Janela de convite com os papéis Admin, Developer e Viewer](img/convidar.png){ width="512" loading="lazy" }
 
 A pessoa recebe um email com um link. O link é válido durante 7 dias e só funciona para o email convidado.
 

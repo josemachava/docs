@@ -4,7 +4,7 @@ Para fazer deploy no Wolke precisas de uma conta. Podes criá-la com GitHub, Goo
 
 ## Criar conta
 
-![Formulário Sign Up](img/criar-conta.png)
+![Formulário Sign Up](img/criar-conta.png){ width="568" loading="lazy" }
 
 Abre a página de [registo](https://www.wolke.co.mz/auth/signup) e escolhe uma das opções.
 

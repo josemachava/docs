@@ -97,7 +97,7 @@ MIDDLEWARE = [
 
 Nos logs deves ver `Detected: python (django)`.
 
-![Logs de build de uma aplicação Django](../img/logs-django.png)
+![Logs de build de uma aplicação Django](../img/logs-django.png){ width="721" loading="lazy" }
 
 ## Domínio próprio
 

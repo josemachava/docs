@@ -9,7 +9,7 @@ Se uma versão nova tiver problemas, volta a uma versão anterior. O Wolke reuti
 3. Clica em **rollback**.
 4. Confirma o commit e clica em **Rollback**.
 
-![Janela de confirmação do rollback](../img/rollback.png)
+![Janela de confirmação do rollback](../img/rollback.png){ width="512" loading="lazy" }
 
 O rollback aparece no topo do histórico como um novo deploy **live**. A versão que estava online passa a **deployed**, por isso podes voltar a ela da mesma forma.
 

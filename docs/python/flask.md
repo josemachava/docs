@@ -47,7 +47,7 @@ O `gunicorn` é o servidor que corre a aplicação em produção. Usa dependênc
 
 Nos logs deves ver `Detected: python (flask)` e, no fim, `Application is now running`.
 
-![Logs de build de uma aplicação Flask](../img/logs-flask.png)
+![Logs de build de uma aplicação Flask](../img/logs-flask.png){ width="721" loading="lazy" }
 
 ## Configuração
 

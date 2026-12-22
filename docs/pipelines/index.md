@@ -2,7 +2,7 @@
 
 Uma pipeline junta as aplicações de desenvolvimento, staging e produção do mesmo projecto. Testas uma versão num stage e só depois a promoves para o seguinte.
 
-![Pipeline com review apps, development, staging e production](../img/pipeline.png)
+![Pipeline com review apps, development, staging e production](../img/pipeline.png){ width="1271" loading="lazy" }
 
 | Stage | Para que serve |
 |---|---|
@@ -22,7 +22,7 @@ Development, Staging e Production têm uma aplicação cada.
     - **Connect GitHub Repo**: liga um repositório e cria uma aplicação nova.
 4. Clica em **Create Pipeline**.
 
-![Formulário Create Pipeline](../img/criar-pipeline.png)
+![Formulário Create Pipeline](../img/criar-pipeline.png){ width="745" loading="lazy" }
 
 A primeira aplicação entra no stage **Development**.
 
@@ -50,7 +50,7 @@ Nada chega a Production sem alguém o promover.
 
 Abre o menu **...** no cartão da aplicação.
 
-![Menu com as opções Move to Staging, Move to Production e Remove from pipeline](../img/mover-app.png)
+![Menu com as opções Move to Staging, Move to Production e Remove from pipeline](../img/mover-app.png){ width="228" loading="lazy" }
 
 - **Move to** muda a aplicação de stage. Se o stage já tiver uma, aparece **Occupied**.
 - **Remove from pipeline** tira a aplicação da pipeline.
