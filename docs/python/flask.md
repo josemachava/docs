@@ -41,7 +41,7 @@ O `gunicorn` é o servidor que corre a aplicação em produção. Usa dependênc
 
 ## Faz o deploy
 
-1. Clica em **New Application** e liga o repositório.
+1. Clica em **New Application** e conecta o repositório.
 2. Adiciona as variáveis de ambiente de que precisas.
 3. Escolhe o plano e clica em **Create Application**.
 

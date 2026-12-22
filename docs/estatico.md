@@ -33,7 +33,7 @@ O Wolke reconhece o projecto como estático a partir de um `index.html` na raiz 
 
 ## Faz o deploy
 
-1. Clica em **New Application** e liga o repositório.
+1. Clica em **New Application** e conecta o repositório.
 2. Escolhe a branch e o plano. O **Launch** chega para a maioria dos sites.
 3. Clica em **Create Application**.
 
@@ -48,5 +48,5 @@ Nos logs deves ver `Detected: html (static)`.
 
 ## A seguir
 
-- [Ligar um domínio próprio](dominios/ligar.md)
+- [Conectar um domínio próprio](dominios/conectar.md)
 - [Publicar a cada push](deploys/index.md#deploy-automatico)

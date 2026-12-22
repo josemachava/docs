@@ -38,8 +38,10 @@ nav:
       - O teu primeiro deploy: wolkeSetup.md
       - Planos e facturação: facturacao.md
   - Frameworks:
+      - React: node/react.md
       - Laravel: php/laravel.md
       - Spring Boot: java/spring-boot.md
+      - Express: node/express.md
       - Next.js: node/nextjs.md
       - Django: python/django.md
       - Flask: python/flask.md
@@ -60,7 +62,7 @@ nav:
       - Review apps: pipelines/review-apps.md
   - Domínios:
       - Comprar um domínio: dominios/comprar.md
-      - Ligar um domínio próprio: dominios/ligar.md
+      - Conectar um domínio próprio: dominios/conectar.md
       - DNS e nameservers: dominios/dns.md
       - Transferir um domínio: dominios/transferir.md
   - Ajuda:

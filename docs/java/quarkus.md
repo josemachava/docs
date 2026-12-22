@@ -81,7 +81,7 @@ java -jar target/quarkus-app/quarkus-run.jar
 
 ## Faz o deploy
 
-1. Clica em **New Application** e liga o repositório.
+1. Clica em **New Application** e conecta o repositório.
 2. Adiciona as [variáveis de ambiente](../configuracao/variaveis.md).
 3. Escolhe o plano. O **Grow** é um bom ponto de partida para o modo JVM.
 4. Clica em **Create Application** e acompanha os [logs](../deploys/logs.md).

@@ -82,9 +82,21 @@
 @media (min-width: 76.25em) {
   .md-sidebar--primary { border-right: 0; }
   .md-nav--primary > .md-nav__title { display: none; }
-  .wk-fw { grid-template-columns: repeat(3, 1fr); }
+  .wk-fw { grid-template-columns: repeat(4, 1fr); }
 }
 .md-footer, .md-footer-meta { background: #fff; color: var(--wk-ink); }
 .md-footer { border-top: 1px solid var(--wk-line); }
 .md-footer__title { background: none; }
 .md-footer-meta.md-typeset a, .md-copyright { color: var(--wk-muted); }
+
+/* Callouts: neutral, no tinted colours. Danger is told apart by a dark border. */
+.md-typeset .admonition,
+.md-typeset details { border: 1px solid #d9dadd !important; border-radius: .2rem; background: #f7f7f7; color: var(--wk-ink); padding: .7rem .9rem; }
+.md-typeset .admonition > .admonition-title,
+.md-typeset details > summary { margin: 0 0 .25rem; padding: 0 0 0 1.35rem; border: 0; background: none; color: var(--wk-ink); font-weight: 650; }
+.md-typeset .admonition > .admonition-title::before,
+.md-typeset details > summary::before { left: 0; top: .12rem; width: .95rem; height: .95rem; background-color: var(--wk-ink); }
+.md-typeset .admonition > :last-child { margin-bottom: 0 !important; }
+.md-typeset .admonition > p:not(.admonition-title) { margin-top: 0; }
+.md-typeset .admonition code { background: #ebebec; }
+.md-typeset .admonition.danger { border-color: var(--wk-ink) !important; }

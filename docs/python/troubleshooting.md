@@ -26,7 +26,7 @@ Começa sempre pelos [logs](../deploys/logs.md) do deploy que falhou.
 ## Base de dados
 
 - Confirma o endereço, a porta e as credenciais em `DATABASE_URL`.
-- Confirma que a base de dados aceita ligações externas.
+- Confirma que a base de dados aceita conexões externas.
 - Se os dados desaparecem depois de um deploy, estás provavelmente a usar SQLite. Muda para PostgreSQL ou MySQL.
 
 ## Domínios

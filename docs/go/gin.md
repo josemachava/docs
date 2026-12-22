@@ -74,7 +74,7 @@ Abre `http://localhost:8080`. Faz commit do `go.mod` e do `go.sum`.
 
 ## Faz o deploy
 
-1. Clica em **New Application** e liga o repositório.
+1. Clica em **New Application** e conecta o repositório.
 2. Adiciona as [variáveis de ambiente](../configuracao/variaveis.md).
 3. Escolhe o plano e clica em **Create Application**.
 4. Confirma nos [logs](../deploys/logs.md) que a linguagem foi detectada e que a aplicação arrancou.

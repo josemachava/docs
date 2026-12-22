@@ -85,7 +85,7 @@ MIDDLEWARE = [
 
 ## Faz o deploy
 
-1. Clica em **New Application** e liga o repositório.
+1. Clica em **New Application** e conecta o repositório.
 2. Adiciona as variáveis de ambiente.
 3. Em **Add Pre-Deploy Command**, escreve:
 
@@ -101,7 +101,7 @@ Nos logs deves ver `Detected: python (django)`.
 
 ## Domínio próprio
 
-Depois de [ligares um domínio](../dominios/ligar.md), acrescenta-o a `ALLOWED_HOSTS` e a `CSRF_TRUSTED_ORIGINS`.
+Depois de [conectares um domínio](../dominios/conectar.md), acrescenta-o a `ALLOWED_HOSTS` e a `CSRF_TRUSTED_ORIGINS`.
 
 ## Problemas?
 

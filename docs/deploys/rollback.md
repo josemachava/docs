@@ -15,7 +15,7 @@ O rollback aparece no topo do histórico como um novo deploy **live**. A versão
 
 ## O que o rollback não faz
 
-- **Não altera o código no GitHub.** Corrige ou reverte o commit antes do próximo deploy. Com o deploy automático ligado, o próximo push publica outra vez o que está na branch.
+- **Não altera o código no GitHub.** Corrige ou reverte o commit antes do próximo deploy. Com o deploy automático activo, o próximo push publica outra vez o que está na branch.
 - **Não desfaz migrações.** A base de dados fica como está. Confirma que a versão anterior funciona com o esquema actual.
 
 ```bash

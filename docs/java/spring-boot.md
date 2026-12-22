@@ -73,7 +73,7 @@ O Spring Boot lê estas variáveis sem código adicional:
 
 ## Faz o deploy
 
-1. Clica em **New Application** e liga o repositório.
+1. Clica em **New Application** e conecta o repositório.
 2. Adiciona as [variáveis de ambiente](../configuracao/variaveis.md).
 3. Escolhe o plano. O Java precisa de mais memória: começa pelo **Grow** e usa o **Scale** se tiveres base de dados e várias dependências.
 4. Clica em **Create Application** e acompanha os [logs](../deploys/logs.md).

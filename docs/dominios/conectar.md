@@ -1,4 +1,4 @@
-# Ligar um domínio próprio
+# Conectar um domínio próprio
 
 Usa o teu domínio numa aplicação Wolke, quer o tenhas comprado aqui ou noutro sítio. A aplicação continua disponível no endereço `onwolke.app`.
 

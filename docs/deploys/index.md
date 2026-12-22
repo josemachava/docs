@@ -18,7 +18,7 @@ Não precisas de escrever um Dockerfile. O Wolke analisa o repositório e mostra
 
 ## Deploy automático
 
-Com o deploy automático ligado, cada push para a branch escolhida cria um novo deploy.
+Com o deploy automático activo, cada push para a branch escolhida cria um novo deploy.
 
 1. Abre a aplicação e entra em **Settings**.
 2. Em **Auto Deploy**, escolhe a branch.
