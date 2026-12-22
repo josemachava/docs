@@ -2,7 +2,7 @@
 
 Tudo o que podes mudar numa aplicação está em **Settings**.
 
-![Página Settings com as secções General, Auto Deploy e Manual Deploy](../img/definicoes.png)
+![Página Settings com as secções General, Auto Deploy e Manual Deploy](../img/definicoes.png){ width="734" loading="lazy" }
 
 | Secção | Para que serve |
 |---|---|

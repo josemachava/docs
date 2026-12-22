@@ -8,13 +8,13 @@ Usa o teu domínio numa aplicação Wolke, quer o tenhas comprado aqui ou noutro
 2. Na secção **Domains**, clica em **Add domain**.
 3. Escreve o domínio completo, como `www.exemplo.com`, e confirma.
 
-![Janela Add domain](../img/adicionar-dominio.png)
+![Janela Add domain](../img/adicionar-dominio.png){ width="512" loading="lazy" }
 
 ## 2. Copia o DNS target
 
 O domínio aparece na lista com o seu **DNS TARGET**. Cada domínio tem um valor diferente, por isso copia o da linha certa.
 
-![Lista de domínios com os respectivos DNS targets](../img/dominios-app.png)
+![Lista de domínios com os respectivos DNS targets](../img/dominios-app.png){ width="721" loading="lazy" }
 
 ## 3. Cria o registo DNS
 

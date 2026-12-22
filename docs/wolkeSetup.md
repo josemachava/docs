@@ -12,7 +12,7 @@ Liga um repositório do GitHub, escolhe um plano e o Wolke põe a tua aplicaçã
 
 No painel, abre **Applications** e clica em **New Application**.
 
-![Lista de aplicações com o botão New Application](img/apps.png)
+![Lista de aplicações com o botão New Application](img/apps.png){ width="981" loading="lazy" }
 
 ## 2. Liga o repositório
 
@@ -20,14 +20,14 @@ No painel, abre **Applications** e clica em **New Application**.
 2. Escolhe a tua conta ou organização na lista.
 3. Escreve o nome do repositório e selecciona-o nos resultados.
 
-![Pesquisa de repositórios no formulário New Application](img/nova-app-repo.png)
+![Pesquisa de repositórios no formulário New Application](img/nova-app-repo.png){ width="745" loading="lazy" }
 
 !!! tip "O repositório não aparece?"
     Confirma que escolheste a conta certa e que deste ao Wolke acesso a esse repositório no GitHub.
 
 ## 3. Configura
 
-![Formulário com nome, branch, variáveis e plano](img/nova-app.png)
+![Formulário com nome, branch, variáveis e plano](img/nova-app.png){ width="745" loading="lazy" }
 
 | Campo | O que faz |
 |---|---|
@@ -41,7 +41,7 @@ No painel, abre **Applications** e clica em **New Application**.
 
 Selecciona **Launch**, **Grow** ou **Scale**. O custo mensal aparece em **Est. cost**, ao lado do botão. Vê a [comparação de planos](facturacao.md#planos).
 
-![Plano Launch seleccionado e custo estimado de 350 MZN](img/plano.png)
+![Plano Launch seleccionado e custo estimado de 350 MZN](img/plano.png){ width="745" loading="lazy" }
 
 ## 5. Faz o deploy
 

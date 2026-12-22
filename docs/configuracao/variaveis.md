@@ -14,7 +14,7 @@ Também podes definir variáveis ao criar a aplicação, com **Add Environment V
 
 Clica em **Raw editor** e cola o conteúdo do teu ficheiro `.env`, ou um objecto JSON com valores em texto. Termina com **Update variables**.
 
-![Raw Editor com os separadores ENV e JSON](../img/raw-editor.png)
+![Raw Editor com os separadores ENV e JSON](../img/raw-editor.png){ width="672" loading="lazy" }
 
 === "ENV"
 

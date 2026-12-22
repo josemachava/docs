@@ -7,7 +7,7 @@ Os logs mostram o build e a execução da aplicação no mesmo sítio.
 1. Abre a aplicação e entra em **Overview**.
 2. Em **Deployment History**, clica em **view logs** no deploy que queres ver.
 
-![Logs de build de uma aplicação Flask](../img/logs-flask.png)
+![Logs de build de uma aplicação Flask](../img/logs-flask.png){ width="721" loading="lazy" }
 
 ## O que procurar
 

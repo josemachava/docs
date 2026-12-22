@@ -18,7 +18,7 @@ Uma review app é uma cópia temporária da aplicação, criada para cada pull r
 3. Escolhe se queres apagar as review apps ao fim de um período, por exemplo 24 horas.
 4. Clica em **Save changes**.
 
-![Painel Configure Review Apps](../img/review-apps.png)
+![Painel Configure Review Apps](../img/review-apps.png){ width="422" loading="lazy" }
 
 O tempo de vida não pode ser prolongado. Quando termina, a review app é apagada, mesmo que o pull request continue aberto.
 

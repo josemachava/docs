@@ -4,7 +4,7 @@
 
 Abre **Domains**, escolhe o domínio e entra em **DNS records**. Aqui podes adicionar, editar, apagar e filtrar registos.
 
-![Tabela de registos DNS](../img/dns.png)
+![Tabela de registos DNS](../img/dns.png){ width="721" loading="lazy" }
 
 ### Adicionar um registo
 
@@ -14,7 +14,7 @@ Abre **Domains**, escolhe o domínio e entra em **DNS records**. Aqui podes adic
 4. Preenche **Value**. O **TTL** é opcional.
 5. Clica em **Add record**.
 
-![Formulário New DNS record](../img/novo-registo.png)
+![Formulário New DNS record](../img/novo-registo.png){ width="512" loading="lazy" }
 
 !!! danger "Não apagues os registos NS e SOA"
     São eles que fazem o domínio funcionar. Se os apagares, o site e o email podem deixar de responder.

@@ -12,7 +12,7 @@ Confirma que tens saldo suficiente. Os domínios são pagos a partir da [carteir
 2. Escreve só o nome, como `lojadoze`, para veres várias extensões, ou o domínio completo, como `acme.com`.
 3. Carrega em Enter.
 
-![Resultados da pesquisa com o preço do primeiro ano e da renovação](../img/procurar-dominio.png)
+![Resultados da pesquisa com o preço do primeiro ano e da renovação](../img/procurar-dominio.png){ width="834" loading="lazy" }
 
 Podes mostrar só os disponíveis, filtrar por extensão e ordenar os resultados.
 
@@ -26,7 +26,7 @@ Podes mostrar só os disponíveis, filtrar por extensão e ordenar os resultados
 3. Escolhe ou adiciona a morada do titular. Os registos de domínios exigem-na.
 4. Clica em **Pay ... from wallet**.
 
-![Resumo do pedido com o total e o preço de renovação](../img/checkout-dominio.png)
+![Resumo do pedido com o total e o preço de renovação](../img/checkout-dominio.png){ width="460" loading="lazy" }
 
 O domínio aparece em **Domains** com o seu estado: **Active** quando o registo foi concluído, **Failed** se não foi possível registá-lo.
 
@@ -36,7 +36,7 @@ O domínio aparece em **Domains** com o seu estado: **Active** quando o registo 
 
 ## Renovar
 
-![Página do domínio com a data de expiração e as definições](../img/dominio.png)
+![Página do domínio com a data de expiração e as definições](../img/dominio.png){ width="734" loading="lazy" }
 
 - **Auto-renew** renova o domínio antes de expirar. Mantém-no ligado e garante que há saldo na carteira.
 - **Renew** acrescenta anos quando quiseres. Somam-se à data de expiração actual.

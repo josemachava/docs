@@ -39,7 +39,7 @@ O Wolke reconhece o projecto como estático a partir de um `index.html` na raiz 
 
 Nos logs deves ver `Detected: html (static)`.
 
-![Logs de build de um site estático](img/logs-estatico.png)
+![Logs de build de um site estático](img/logs-estatico.png){ width="721" loading="lazy" }
 
 ## O site não abre?
 
