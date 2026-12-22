@@ -1,65 +1,83 @@
-# =================================================================
-# BASE CONFIGURATION
-# =================================================================
-site_name: "Wolke Docs"
+site_name: Wolke Docs
 site_url: https://docs.wolke.host/
+site_description: Documentação do Wolke, a plataforma cloud para publicar aplicações a partir do GitHub.
 
-# =================================================================
-# THEME CONFIGURATION
-# =================================================================
 theme:
   name: material
-  language: en
-
-  # 1. Mixed Color Palette (Dark Header, Light Body, Purple Accent)
+  language: pt
+  custom_dir: overrides
+  font:
+    text: Inter
+    code: JetBrains Mono
   palette:
-    # Use the 'default' scheme for a light background and sidebar
     scheme: default
-
-    # Set the 'primary' color to black for the **top header** background
     primary: white
-
-    # Set the 'accent' color to deep-purple for links and the active sidebar highlight
-    accent: deep-purple
-
-  # 2. Features (Layout and Navigation)
+    accent: indigo
   features:
-    # Creates the top-level navigation (e.g., "Docs", "Changelog")
-    - navigation.tabs
-    - navigation.tabs.sticky
-    # Keeps the primary sidebar fixed for easy scrolling
-    - navigation.expand
-    # Integrates the secondary sidebar (Page Table of Contents) into the main content area
-    - toc.integrate
-    # Adds a subtle vertical line to expanded sections in the left sidebar
-    - navigation.path
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - content.code.copy
+    - content.tabs.link
+    - toc.follow
+    - search.suggest
+    - search.highlight
 
-  # 3. Custom Assets
-  extra_css:
-    # Link to a custom stylesheet for fine-tuning
-    - stylesheets/extra.css
+extra_css:
+  - stylesheets/extra.css
 
-# =================================================================
-# NAVIGATION
-# =================================================================
+copyright: Wolke
+
+extra:
+  generator: false
+
 nav:
-  - Docs:
-      - "Home": index.md
-      - "Conta e acesso": conta.md
-      - "Wolke Setup": wolkeSetup.md
-      - "Django Deploy": python/django.md
-      - "Flask Deploy": python/flask.md
-      - "Troubleshooting": python/troubleshooting.md
-      - "Pipelines": pipelines/index.md
-  - Node.js:
-      - "Next.js Deploy": node/nextjs.md
+  - Começar:
+      - Início: index.md
+      - Conta e acesso: conta.md
+      - O teu primeiro deploy: wolkeSetup.md
+      - Planos e facturação: facturacao.md
+  - Frameworks:
+      - Site estático: estatico.md
+      - Flask: python/flask.md
+      - Django: python/django.md
+      - FastAPI: python/fastapi.md
+      - Laravel: php/laravel.md
+      - Next.js: node/nextjs.md
+  - Deploys:
+      - Como funcionam: deploys/index.md
+      - Logs: deploys/logs.md
+      - Rollback: deploys/rollback.md
+  - Configuração:
+      - Variáveis de ambiente: configuracao/variaveis.md
+      - Pre-Deploy Command: configuracao/pre-deploy.md
+      - Definições da aplicação: configuracao/definicoes.md
+  - Pipelines:
+      - Criar e promover: pipelines/index.md
+      - Review apps: pipelines/review-apps.md
+  - Domínios:
+      - Comprar um domínio: dominios/comprar.md
+      - Ligar um domínio próprio: dominios/ligar.md
+      - DNS e nameservers: dominios/dns.md
+      - Transferir um domínio: dominios/transferir.md
+  - Ajuda:
+      - Equipa e acessos: equipa.md
+      - Resolução de problemas: python/troubleshooting.md
 
-# =================================================================
-# MARKDOWN EXTENSIONS (for enhanced content features)
-# =================================================================
 markdown_extensions:
-  - admonition # For callout boxes (like the "Render is a unified cloud..." box)
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
   - pymdownx.details
   - pymdownx.superfences
-  - pymdownx.highlight # For professional code blocks
-  - attr_list # Allows styling individual elements with custom classes
+  - pymdownx.highlight
+  - pymdownx.inlinehilite
+  - pymdownx.tabbed:
+      alternate_style: true
+
+validation:
+  links:
+    anchors: warn

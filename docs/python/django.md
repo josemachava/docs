@@ -1,249 +1,108 @@
-# Deploy de Aplicações Django no Wolke
+# Django
 
-## Overview
+Publica uma aplicação Django no Wolke.
 
-Este guia descreve como fazer deploy de aplicações **Django** no wolke, incluindo configuração de ambiente, base de dados, estáticos, media, Gunicorn, migrações e boas práticas de produção.
+## Prepara o projecto
 
-## About Django
-
-Django é um framework web Python de alto nível que incentiva desenvolvimento rápido e design limpo. Inclui autenticação, ORM, admin e várias funcionalidades “batteries‑included”.
-
-## Pré‑requisitos
-
-- Python 3.10+
-- Django 4.2+ (ou 5+)
-- Gunicorn
-- Git
-- Conta wolke
-
-## Configuração Inicial no wolke
-
-Para passos comuns a qualquer framework, consulta [wolkeSetup.md](../wolkeSetup.md). O que é específico do Django está detalhado abaixo.
-
-## Estrutura Recomendada do Projeto
+O `manage.py` e o `requirements.txt` ficam na raiz do repositório.
 
 ```
 .
 ├── manage.py
+├── requirements.txt
 ├── myproject/
-│   ├── __init__.py
 │   ├── settings.py
 │   ├── urls.py
-│   ├── wsgi.py
-│   └── asgi.py
-├── myapp/
-│   ├── views.py
-│   └── urls.py
-├── requirements.txt
-└── static/
+│   └── wsgi.py
+└── myapp/
 ```
 
-## Exemplo de Aplicação Django
-
-`myapp/views.py`:
-
-```python
-from django.http import JsonResponse
-
-def healthz(request):
-    return JsonResponse({"status": "ok"})
-```
-
-`myapp/urls.py`:
-
-```python
-from django.urls import path
-from .views import healthz
-
-urlpatterns = [
-    path("healthz/", healthz),
-]
-```
-
-`myproject/urls.py`:
-
-```python
-from django.contrib import admin
-from django.urls import include, path
-
-urlpatterns = [
-    path("admin/", admin.site.urls),
-    path("", include("myapp.urls")),
-]
-```
-
-## requirements.txt (exemplo)
-
-```
-Django>=4.2
-Gunicorn>=21.2
-django-environ>=0.11
-dj-database-url>=2.1
+```text title="requirements.txt"
+Django>=5.2,<6.0
+gunicorn>=23.0
 whitenoise>=6.6
+dj-database-url>=2.1
 psycopg[binary]>=3.1
 ```
 
-## Configuração do `settings.py` para Produção
+!!! note "Versão do Python"
+    O Wolke usa Python 3.11 para projectos Django. O Django 6 exige Python 3.12, por isso usa o Django 5.2.
 
-```python
+## Configura o `settings.py`
+
+```python title="settings.py"
 import os
+
 import dj_database_url
 
+SECRET_KEY = os.environ["SECRET_KEY"]
 DEBUG = os.getenv("DEBUG", "False") == "True"
-SECRET_KEY = os.getenv("SECRET_KEY")
-ALLOWED_HOSTS = os.getenv("ALLOWED_HOSTS", "minha-app.onwolke.app").split(",")
-CSRF_TRUSTED_ORIGINS = os.getenv("CSRF_TRUSTED_ORIGINS", "https://minha-app.onwolke.app").split(",")
 
-DATABASES = {
-    "default": dj_database_url.config(default=os.getenv("DATABASE_URL"))
-}
+ALLOWED_HOSTS = os.getenv("ALLOWED_HOSTS", ".onwolke.app").split(",")
+CSRF_TRUSTED_ORIGINS = os.getenv(
+    "CSRF_TRUSTED_ORIGINS", "https://*.onwolke.app"
+).split(",")
+
+DATABASES = {"default": dj_database_url.config()}
 
 STATIC_URL = "/static/"
-STATIC_ROOT = os.path.join(BASE_DIR, "staticfiles")
-
-MIDDLEWARE = [
-    "django.middleware.security.SecurityMiddleware",
-    "whitenoise.middleware.WhiteNoiseMiddleware",
-    # ... outros middlewares
-]
+STATIC_ROOT = BASE_DIR / "staticfiles"
 
 STORAGES = {
     "default": {"BACKEND": "django.core.files.storage.FileSystemStorage"},
-    "staticfiles": {"BACKEND": "whitenoise.storage.CompressedManifestStaticFilesStorage"},
-}
-
-MEDIA_URL = "/media/"
-MEDIA_ROOT = os.path.join(BASE_DIR, "media")
-```
-
-## Variáveis de Ambiente (Django)
-
-Define no painel do wolke:
-
-- `DJANGO_SETTINGS_MODULE`
-- `SECRET_KEY`
-- `DEBUG` (usar `False` em produção)
-- `ALLOWED_HOSTS` (ex: `minha-app.onwolke.app`)
-- `CSRF_TRUSTED_ORIGINS` (ex: `https://minha-app.onwolke.app`)
-- `DATABASE_URL`
-- `REDIS_URL` (opcional, cache/Celery)
-
-### Exemplo com `django-environ`
-
-```python
-import environ
-
-env = environ.Env()
-
-environ.Env.read_env()
-
-SECRET_KEY = env("SECRET_KEY")
-DEBUG = env.bool("DEBUG", default=False)
-ALLOWED_HOSTS = env.list("ALLOWED_HOSTS", default=["minha-app.onwolke.app"])
-CSRF_TRUSTED_ORIGINS = env.list("CSRF_TRUSTED_ORIGINS", default=["https://minha-app.onwolke.app"])
-DATABASES = {
-    "default": env.db("DATABASE_URL")
-}
-```
-
-### Segurança (Checklist)
-
-- `DEBUG=False`
-- `ALLOWED_HOSTS` definido
-- `CSRF_TRUSTED_ORIGINS` definido
-- `SECRET_KEY` via variável de ambiente
-- `SECURE_SSL_REDIRECT=True` (se terminações TLS forem geridas pelo wolke)
-- `SESSION_COOKIE_SECURE=True` e `CSRF_COOKIE_SECURE=True`
-
-## Base de Dados
-
-### PostgreSQL (recomendado)
-
-- Define `DATABASE_URL` (ex: `postgres://user:pass@host:5432/dbname`).
-- Executa migrações após o deploy.
-
-### MySQL (opcional)
-
-- Instala driver apropriado (ex: `mysqlclient` ou `PyMySQL`).
-- Define `DATABASE_URL` no formato MySQL.
-
-## Ficheiros Estáticos
-
-- Usa `collectstatic` no build.
-- `WhiteNoise` serve estáticos sem configuração extra.
-
-## Media Files
-
-- Em produção, recomenda‑se armazenamento externo (S3/MinIO).
-- Para persistência, configura um storage backend (ex: `django-storages`).
-
-## Migrações
-
-### Pré‑Deploy Command (recomendado)
-
-Para rodar migrações automaticamente a cada deploy, adiciona este comando no campo **Pre‑Deploy Command** nas **Settings** da aplicação (ver imagens):
-
-```bash
-python manage.py migrate
-```
-
-## Health Check
-
-Usa o endpoint `/healthz/` e configura o health check no wolke apontando para este caminho.
-
-## Logging e Monitorização
-
-```python
-LOGGING = {
-    "version": 1,
-    "disable_existing_loggers": False,
-    "handlers": {
-        "console": {
-            "class": "logging.StreamHandler",
-        }
-    },
-    "root": {
-        "handlers": ["console"],
-        "level": "INFO",
+    "staticfiles": {
+        "BACKEND": "whitenoise.storage.CompressedManifestStaticFilesStorage"
     },
 }
+
+SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
+SESSION_COOKIE_SECURE = True
+CSRF_COOKIE_SECURE = True
 ```
 
-## Cache (Redis / Memcached)
+Acrescenta o WhiteNoise logo a seguir ao `SecurityMiddleware`:
 
-```python
-CACHES = {
-    "default": {
-        "BACKEND": "django.core.cache.backends.redis.RedisCache",
-        "LOCATION": os.getenv("REDIS_URL"),
-    }
-}
+```python title="settings.py"
+MIDDLEWARE = [
+    "django.middleware.security.SecurityMiddleware",
+    "whitenoise.middleware.WhiteNoiseMiddleware",
+    # restantes middlewares
+]
 ```
 
-## Celery (tarefas em background)
+## Variáveis de ambiente
 
-- Define `REDIS_URL` como broker.
-- Exemplo de comando para worker:
+| Variável | Exemplo |
+|---|---|
+| `SECRET_KEY` | Uma chave longa e aleatória |
+| `DEBUG` | `False` |
+| `DATABASE_URL` | `postgresql://user:password@host:5432/db` |
+| `ALLOWED_HOSTS` | `minha-app.onwolke.app,www.exemplo.com` |
+| `CSRF_TRUSTED_ORIGINS` | `https://minha-app.onwolke.app,https://www.exemplo.com` |
 
-```bash
-celery -A myproject worker -l info
-```
+!!! warning "Não uses SQLite em produção"
+    O disco da aplicação é temporário. Com SQLite, os dados perdem-se num novo deploy ou reinício. Usa PostgreSQL.
 
-> Se precisares de workers separados, cria um serviço adicional no wolke com esse comando.
+## Faz o deploy
 
-## Comandos de Deploy
+1. Clica em **New Application** e liga o repositório.
+2. Adiciona as variáveis de ambiente.
+3. Em **Add Pre-Deploy Command**, escreve:
 
-```bash
-git add .
-git commit -m "Deploy Django"
-git push origin main
-```
+    ```bash
+    python manage.py migrate && python manage.py collectstatic --noinput
+    ```
 
-## Troubleshooting
+4. Escolhe o plano e clica em **Create Application**.
 
-Consulta [troubleshooting.md](troubleshooting.md) para erros comuns.
+Nos logs deves ver `Detected: python (django)`.
 
-## Links Úteis
+![Logs de build de uma aplicação Django](../img/logs-django.png)
 
-- Wolke: https://www.wolke.co.mz/apps/create
-- Django Docs: https://docs.djangoproject.com/
+## Domínio próprio
+
+Depois de [ligares um domínio](../dominios/ligar.md), acrescenta-o a `ALLOWED_HOSTS` e a `CSRF_TRUSTED_ORIGINS`.
+
+## Problemas?
+
+Consulta a [resolução de problemas](troubleshooting.md).

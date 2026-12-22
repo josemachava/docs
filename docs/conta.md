@@ -4,6 +4,8 @@ Para fazer deploy no Wolke precisas de uma conta. Podes criá-la com GitHub, Goo
 
 ## Criar conta
 
+![Formulário Sign Up](img/criar-conta.png)
+
 Abre a página de [registo](https://www.wolke.co.mz/auth/signup) e escolhe uma das opções.
 
 ### Com GitHub ou Google
@@ -38,6 +40,10 @@ Clica em **Continue with GitHub** ou **Continue with Google** e autoriza o acess
 3. Clica em **Send Reset Link**.
 4. Segue as instruções enviadas para o teu email.
 
+## Actualizar o perfil
+
+Abre o menu da conta, no canto superior direito, e escolhe **Profile**. Podes mudar o nome, o telefone e a palavra-passe. O email não pode ser alterado, porque é o teu início de sessão.
+
 ## Próximo passo
 
-Com a conta criada, continua para a [configuração inicial](wolkeSetup.md).
+Faz o teu [primeiro deploy](wolkeSetup.md).

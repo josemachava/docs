@@ -1,75 +1,20 @@
-# Wolke Documentation
+---
+title: Início
+hide:
+  - toc
+---
 
-**Deploy moderno. Produção real. Sem complexidade.**
+<h1 class="wk-title">Documentação do Wolke</h1>
+<p class="wk-lead">Aprende a publicar e a gerir as tuas aplicações no Wolke.</p>
 
-O **Wolke** é uma plataforma cloud (PaaS) que permite fazer deploy de aplicações directamente a partir de um repositório Git com builds automáticos, execução em produção e zero gestão de servidores.
-
-## Porquê o Wolke?
-
-O Wolke foi criado para developers que querem:
-
-- Deploy rápido e previsível
-- Infraestrutura gerida
-- Configuração mínima
-- Produção desde o primeiro deploy
-
-Tudo isto usando apenas **Git**.
-
-## Como funciona
-
-```
-git push → build automático → aplicação online
-```
-
-## Linguagens Suportadas
-
-- Python
-- Node.js
-- Go
-- Java
-- PHP
-
-## Frameworks Suportados
-
-### Python
-
-- Flask
-- Django
-- FastAPI
-
-### Node.js
-
-- Express
-- NestJS
-- Next.js
-
-### Go
-
-- Gin
-- Echo
-- Fiber
-
-### Java
-
-- Spring Boot
-
-### PHP
-
-- Laravel
-
-## Começar
-
-- [Conta e acesso](./conta.md)
-- [Configuração inicial](./wolkeSetup.md)
-- [Pipelines](./pipelines/index.md)
-
-## Guias de Deploy
-
-### Python
-
-- [Deploy Flask](./python/flask.md)
-- [Deploy Django](./python/django.md)
-
-### Node.js
-
-- [Deploy Next.js](./node/nextjs.md)
+<div class="wk-home">
+<section class="wk-hero">
+<div>
+<h2>Publica a tua primeira aplicação</h2>
+<p>Liga um repositório do GitHub e fica online. Pagas em meticais, com M-Pesa.</p>
+<a class="wk-btn wk-btn--main" href="wolkeSetup/">Fazer o primeiro deploy</a>
+<a class="wk-btn" href="#frameworks">Escolher uma framework</a>
+</div>
+<svg class="wk-lines" viewBox="0 0 360 220" fill="none" aria-hidden="true"><path d="M0 40h90l50 60h90l40-50h90M140 100l50 70h170M0 170h100l40-70"/><g><circle cx="90" cy="40" r="5"/><circle cx="140" cy="100" r="5"/><circle cx="230" cy="100" r="5"/><circle cx="270" cy="50" r="5"/><circle cx="190" cy="170" r="5"/><circle cx="100" cy="170" r="5"/></g><text x="64" y="26">repo</text><text x="205" y="124">build</text><text x="262" y="36">live</text><text x="206" y="194">domínio</text></svg>
+</section>
+<section class="wk-sec"><h2>Publicar</h2><div class="wk-grid"><div class="wk-card"><span class="wk-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V4m0 0L8 8m4-4 4 4M4 15v4h16v-4"/></svg></span><div><h3>Aplicações</h3><p>Do repositório ao endereço público.</p><ul><li><a href="wolkeSetup/">O teu primeiro deploy</a></li><li><a href="deploys/">Como funcionam os deploys</a></li><li><a href="facturacao/">Planos e preços</a></li></ul></div></div><div class="wk-card"><span class="wk-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/><path d="M7 12h3m4 0h3"/></svg></span><div><h3>Pipelines</h3><p>Testa antes de chegar a produção.</p><ul><li><a href="pipelines/">Criar uma pipeline</a></li><li><a href="pipelines/#promover">Promover uma versão</a></li><li><a href="pipelines/review-apps/">Review apps</a></li></ul></div></div><div class="wk-card"><span class="wk-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><path d="M4 12h16M12 4c3 3 3 13 0 16M12 4c-3 3-3 13 0 16"/></svg></span><div><h3>Domínios</h3><p>Compra ou liga o teu domínio.</p><ul><li><a href="dominios/comprar/">Comprar um domínio</a></li><li><a href="dominios/ligar/">Ligar a uma aplicação</a></li><li><a href="dominios/dns/">Registos DNS</a></li></ul></div></div></div></section><section class="wk-sec" id="frameworks"><h2>Frameworks</h2><div class="wk-fw"><a href="estatico/"><b>HTML</b><span>Site estático</span></a><a href="python/flask/"><b>Fl</b><span>Flask</span></a><a href="python/django/"><b>Dj</b><span>Django</span></a><a href="python/fastapi/"><b>FA</b><span>FastAPI</span></a><a href="php/laravel/"><b>La</b><span>Laravel</span></a><a href="node/nextjs/"><b>N</b><span>Next.js</span></a></div></section><section class="wk-sec"><h2>Configurar e operar</h2><div class="wk-grid"><div class="wk-card"><span class="wk-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h9m4 0h3M4 17h3m4 0h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/></svg></span><div><h3>Configuração</h3><p>Ajusta cada aplicação.</p><ul><li><a href="configuracao/variaveis/">Variáveis de ambiente</a></li><li><a href="configuracao/pre-deploy/">Pre-Deploy Command</a></li><li><a href="configuracao/definicoes/">Definições</a></li></ul></div></div><div class="wk-card"><span class="wk-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h10a5 5 0 0 1 0 10h-3M4 10l4-4m-4 4 4 4"/></svg></span><div><h3>Operação</h3><p>Acompanha e recupera.</p><ul><li><a href="deploys/logs/">Logs</a></li><li><a href="deploys/rollback/">Rollback</a></li><li><a href="python/troubleshooting/">Resolução de problemas</a></li></ul></div></div><div class="wk-card"><span class="wk-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="9" r="3"/><path d="M3 19c0-3 3-5 6-5s6 2 6 5M16 6.5a3 3 0 0 1 0 5M18 14.5c2 .7 3 2.300 3 4.500"/></svg></span><div><h3>Conta e equipa</h3><p>Acessos, saldo e facturas.</p><ul><li><a href="conta/">Conta e acesso</a></li><li><a href="equipa/">Equipa e papéis</a></li><li><a href="facturacao/#carregar-a-carteira">Carregar a carteira</a></li></ul></div></div></div></section></div>

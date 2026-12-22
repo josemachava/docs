@@ -1,42 +1,56 @@
-# Configuração Inicial no Wolke
+# O teu primeiro deploy
 
-Este guia cobre o setup inicial e a configuração básica para **qualquer** aplicação no wolke.
+Liga um repositório do GitHub, escolhe um plano e o Wolke põe a tua aplicação online com um endereço `onwolke.app`.
 
-## Pré‑requisitos
+## Antes de começar
 
-- Conta no Wolke ([como criar](conta.md))
-- Repositório Git com o projeto
-- Runtime compatível com a stack (Python/Node/Go/etc.)
+- Uma [conta Wolke](conta.md)
+- Um repositório no GitHub, público ou privado
+- [Saldo na carteira](facturacao.md) para o plano que vais escolher
 
-## Criar a Aplicação no Wolke
+## 1. Cria a aplicação
 
-1. Acede ao painel: [https://www.wolke.co.mz/apps/create](https://www.wolke.co.mz/apps/create)
-2. Cria uma nova aplicação.
-3. Seleciona **Deploy via Git**.
-4. Escolhe o repositório e a branch.
-5. Confirma para iniciar o primeiro deploy.
+No painel, abre **Applications** e clica em **New Application**.
 
-## Variáveis de Ambiente e Segredos
+![Lista de aplicações com o botão New Application](img/apps.png)
 
-Define as variáveis no painel do Wolke (Settings → Environment). Exemplos comuns:
+## 2. Liga o repositório
 
-- `DATABASE_URL`
-- `REDIS_URL`
-- `SENTRY_DSN`
-- `APP_ENV=production`
+1. Se ainda não ligaste o GitHub, liga-o e autoriza o acesso aos teus repositórios. Quando estiver pronto, aparece **GitHub Connected**.
+2. Escolhe a tua conta ou organização na lista.
+3. Escreve o nome do repositório e selecciona-o nos resultados.
 
-> Para comandos específicos (ex: Gunicorn, collectstatic), consulta o guia do teu framework.
+![Pesquisa de repositórios no formulário New Application](img/nova-app-repo.png)
 
-## Deploy via Git
+!!! tip "O repositório não aparece?"
+    Confirma que escolheste a conta certa e que deste ao Wolke acesso a esse repositório no GitHub.
 
-Cada push para a branch configurada cria um novo deploy:
+## 3. Configura
 
-```bash
-git add .
-git commit -m "Deploy on wolke"
-git push origin main
-```
+![Formulário com nome, branch, variáveis e plano](img/nova-app.png)
 
-## Links Úteis
+| Campo | O que faz |
+|---|---|
+| **Application name** | Nome da aplicação. Faz parte do endereço `onwolke.app`. |
+| **Branch** | A branch que o Wolke usa para o deploy. |
+| **Enable Automatic Deploys** | Faz um novo deploy a cada push para essa branch. |
+| **Add Environment Variables** | [Variáveis de ambiente](configuracao/variaveis.md) da aplicação. |
+| **Add Pre-Deploy Command** | [Comando](configuracao/pre-deploy.md) que corre antes de a aplicação arrancar, como migrações. |
 
-- Wolke: [https://www.wolke.co.mz/apps/create](https://www.wolke.co.mz/apps/create)
+## 4. Escolhe o plano
+
+Selecciona **Launch**, **Grow** ou **Scale**. O custo mensal aparece em **Est. cost**, ao lado do botão. Vê a [comparação de planos](facturacao.md#planos).
+
+![Plano Launch seleccionado e custo estimado de 350 MZN](img/plano.png)
+
+## 5. Faz o deploy
+
+Clica em **Create Application**. O valor do plano é debitado da tua carteira e o build começa.
+
+O Wolke detecta a linguagem e a framework a partir dos ficheiros do repositório. Acompanha tudo nos [logs](deploys/logs.md). Quando o deploy ficar **live**, abre o endereço que aparece no topo da página da aplicação.
+
+## Próximos passos
+
+- [Ligar um domínio próprio](dominios/ligar.md)
+- [Criar uma pipeline](pipelines/index.md) com desenvolvimento, staging e produção
+- [Convidar a tua equipa](equipa.md)
