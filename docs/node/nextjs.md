@@ -3,7 +3,7 @@ title: Next.js
 description: Como publicar uma aplicação Next.js no Wolke, com preços em meticais e pagamento por M-Pesa.
 ---
 
-# Next.js
+# ![](../img/logos/nextjs.svg){ .wk-logo-h1 } Next.js
 
 Publica uma aplicação Next.js no Wolke a partir do GitHub.
 

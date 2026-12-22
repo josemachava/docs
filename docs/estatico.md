@@ -1,4 +1,4 @@
-# Site estático
+# ![](img/logos/html.svg){ .wk-logo-h1 } Site estático
 
 Publica um site feito em HTML, CSS e JavaScript, sem servidor nem build.
 

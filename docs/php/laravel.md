@@ -1,4 +1,4 @@
-# Laravel
+# ![](../img/logos/laravel.svg){ .wk-logo-h1 } Laravel
 
 Publica uma aplicação Laravel no Wolke.
 

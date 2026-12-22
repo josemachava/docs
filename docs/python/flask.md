@@ -1,4 +1,4 @@
-# Flask
+# ![](../img/logos/flask.svg){ .wk-logo-h1 } Flask
 
 Publica uma aplicação Flask no Wolke.
 

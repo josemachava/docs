@@ -7,7 +7,7 @@ Começa sempre pelos [logs](../deploys/logs.md) do deploy que falhou.
 | Sintoma | O que verificar |
 |---|---|
 | O repositório não aparece na pesquisa | A conta escolhida na lista e as permissões do Wolke no GitHub |
-| A framework detectada está errada | Se os ficheiros principais (`app.py`, `manage.py`, `artisan`, `package.json`, `index.html`) estão na raiz |
+| A framework detectada está errada | Se os ficheiros principais (`app.py`, `manage.py`, `artisan`, `package.json`, `go.mod`, `pom.xml`, `index.html`) estão na raiz |
 | As dependências falham a instalar | Se as versões em `requirements.txt` funcionam com Python 3.11 |
 | `ModuleNotFoundError` | Se o pacote está no `requirements.txt` |
 | O deploy falha sem erro da aplicação | Tenta outra vez com **Deploy now** |

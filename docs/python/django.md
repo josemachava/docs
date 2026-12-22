@@ -1,4 +1,4 @@
-# Django
+# ![](../img/logos/django.svg){ .wk-logo-h1 } Django
 
 Publica uma aplicação Django no Wolke.
 

@@ -38,12 +38,15 @@ nav:
       - O teu primeiro deploy: wolkeSetup.md
       - Planos e facturação: facturacao.md
   - Frameworks:
-      - Site estático: estatico.md
-      - Flask: python/flask.md
-      - Django: python/django.md
-      - FastAPI: python/fastapi.md
       - Laravel: php/laravel.md
+      - Spring Boot: java/spring-boot.md
       - Next.js: node/nextjs.md
+      - Django: python/django.md
+      - Flask: python/flask.md
+      - FastAPI: python/fastapi.md
+      - Quarkus: java/quarkus.md
+      - Gin: go/gin.md
+      - Site estático: estatico.md
   - Deploys:
       - Como funcionam: deploys/index.md
       - Logs: deploys/logs.md

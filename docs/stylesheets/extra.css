@@ -74,7 +74,8 @@
 .wk-fw { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: .6rem; }
 .wk-fw a { display: flex; align-items: center; gap: .6rem; padding: .7rem; border: 1px solid var(--wk-line); border-radius: .4rem; color: var(--wk-ink); font-weight: 600; }
 .wk-fw a:hover, .wk-fw a:focus-visible { border-color: var(--wk-blue); color: var(--wk-blue); }
-.wk-fw b { min-width: 2rem; padding: .25rem .3rem; border-radius: .25rem; background: var(--wk-blue-soft); color: var(--wk-blue); font-size: .6rem; text-align: center; }
+.wk-fw img { width: 1.4rem; height: 1.4rem; flex: none; }
+.md-typeset h1 .wk-logo-h1 { width: 2rem; height: 2rem; margin-right: .3rem; vertical-align: -.35rem; }
 @media (max-width: 45em) { .wk-hero { grid-template-columns: 1fr; } .wk-lines { display: none; } }
 
 /* Light footer, tidy sidebar */

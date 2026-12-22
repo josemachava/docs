@@ -1,4 +1,4 @@
-# FastAPI
+# ![](../img/logos/fastapi.svg){ .wk-logo-h1 } FastAPI
 
 Publica uma API FastAPI no Wolke.
 
