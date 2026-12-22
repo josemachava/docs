@@ -1,16 +1,16 @@
 ---
-title: Como fazer deploy de aplicações Next.js no Wolke.host
-description: Guia completo para fazer deploy de aplicações Next.js no Wolke.host, a plataforma de hospedagem moçambicana com pagamento via M-Pesa.
+title: Como fazer deploy de aplicações Next.js no Wolke
+description: Guia completo para fazer deploy de aplicações Next.js no Wolke, a plataforma de hospedagem moçambicana com pagamento via M-Pesa.
 tags:
   - Next.js
-  - Wolke.host
+  - Wolke
   - Deploy
   - Moçambique
 ---
 
-# Como fazer deploy de aplicações Next.js no Wolke.host
+# Como fazer deploy de aplicações Next.js no Wolke
 
-O [Wolke.host](https://wolke.host) é uma plataforma de hospedagem moçambicana que permite fazer deploy de aplicações web directamente a partir do GitHub. Ao contrário de plataformas como Vercel ou Netlify que cobram em dólares americanos, o Wolke factura em Meticais (MZN) e aceita pagamento via M-Pesa, tornando-o acessível a qualquer developer ou empresa em Moçambique.
+O [Wolke](https://www.wolke.co.mz) é uma plataforma de hospedagem moçambicana que permite fazer deploy de aplicações web directamente a partir do GitHub. Ao contrário de plataformas como Vercel ou Netlify que cobram em dólares americanos, o Wolke factura em Meticais (MZN) e aceita pagamento via M-Pesa, tornando-o acessível a qualquer developer ou empresa em Moçambique.
 
 Neste artigo, vamos percorrer todo o processo desde a criação da conta até ao momento em que a tua aplicação Next.js fica online com um URL público.
 
@@ -38,11 +38,11 @@ Faz push para um repositório no GitHub antes de continuar.
 
 ## Criar e activar a conta no Wolke
 
-Acede a [wolke.host](https://wolke.host) e regista a tua conta preenchendo o nome, email e palavra-passe. Após o registo, o Wolke envia um email de confirmação. Clica no link de activação antes de tentares fazer login — sem esse passo o acesso ao dashboard não é possível.
+Acede a [wolke.co.mz](https://www.wolke.co.mz) e regista a tua conta com GitHub, Google ou email (ver [Conta e acesso](../conta.md)). Se usares email, preenche o nome, o email e a palavra-passe. Após o registo com email, o Wolke envia um email de confirmação. Clica no link de activação antes de tentares fazer login — sem esse passo o acesso ao dashboard não é possível.
 
-![Formulário de criação de conta no Wolke.host](assets/nextjs-assets/fig-1.png)
+![Formulário de criação de conta no Wolke](assets/nextjs-assets/fig-1.png)
 
-*Formulário de registo do Wolke.host*
+*Formulário de registo do Wolke*
 
 !!! tip "Dica"
     Se não vires o email na caixa de entrada, verifica a pasta de spam.
@@ -144,21 +144,17 @@ O Wolke oferece três pacotes, todos com preços em MZN:
 
 | Pacote | Preço | CPU | RAM | Instâncias |
 |--------|-------|-----|-----|------------|
-| Launch | 0 MZN/mês | 0.125 | 256 MB | 1 |
-| Grow | 350 MZN/mês | 0.250 | 512 MB | 1 |
-| Scale | 650 MZN/mês | 0.500 | 1 GB | 1 |
-
-![Tabela de planos Launch, Grow e Scale com preços e recursos](assets/nextjs-assets/fig-7.png)
-
-*Planos disponíveis no Wolke.host com preços em MZN*
+| Launch | 350 MZN/mês | 0.125 | 256 MB | 1 |
+| Grow | 650 MZN/mês | 0.250 | 512 MB | 1 |
+| Scale | 1 250 MZN/mês | 0.500 | 1 GB | 1 |
 
 ### Qual pacote escolher para Next.js?
 
-**Launch (0 MZN/mês):** Adequado para portfólios e MVPs com tráfego baixo.
+**Launch (350 MZN/mês):** Adequado para portfólios e MVPs com tráfego baixo.
 
-**Grow (350 MZN/mês):** Boa opção para aplicações pequenas em produção.
+**Grow (650 MZN/mês):** Boa opção para aplicações pequenas em produção.
 
-**Scale (650 MZN/mês):** Recomendado para aplicações com SSR pesado. O ponto de equilíbrio para a maioria dos casos em produção e para aplicações de alta disponibilidade com muitos utilizadores simultâneos.
+**Scale (1 250 MZN/mês):** Recomendado para aplicações com SSR pesado. O ponto de equilíbrio para a maioria dos casos em produção e para aplicações de alta disponibilidade com muitos utilizadores simultâneos.
 
 !!! tip "Dica"
     Podes sempre mudar de pacote mais tarde nas configurações da app.
@@ -224,6 +220,6 @@ O dashboard de cada app tem três tabs principais:
 
 ## Conclusão
 
-O Wolke.host simplifica consideravelmente o processo de deploy de aplicações Next.js, especialmente para developers moçambicanos que querem evitar os custos em dólares das plataformas internacionais.
+O Wolke simplifica consideravelmente o processo de deploy de aplicações Next.js, especialmente para developers moçambicanos que querem evitar os custos em dólares das plataformas internacionais.
 
 O fluxo completo — desde criar conta, ligar GitHub, configurar e pagar via M-Pesa — demora menos de 10 minutos. Com preços em MZN, suporte a deploys automáticos via push e um URL público gerado automaticamente, o Wolke é uma alternativa local a levar a sério no ecossistema tech moçambicano.

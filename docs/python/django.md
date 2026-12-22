@@ -11,7 +11,7 @@ Django é um framework web Python de alto nível que incentiva desenvolvimento r
 ## Pré‑requisitos
 
 - Python 3.10+
-- Django 4+ (ou 5+)
+- Django 4.2+ (ou 5+)
 - Gunicorn
 - Git
 - Conta wolke
@@ -91,8 +91,8 @@ import dj_database_url
 
 DEBUG = os.getenv("DEBUG", "False") == "True"
 SECRET_KEY = os.getenv("SECRET_KEY")
-ALLOWED_HOSTS = os.getenv("ALLOWED_HOSTS", "app.wolke.host").split(",")
-CSRF_TRUSTED_ORIGINS = os.getenv("CSRF_TRUSTED_ORIGINS", "https://app.wolke.host").split(",")
+ALLOWED_HOSTS = os.getenv("ALLOWED_HOSTS", "minha-app.onwolke.app").split(",")
+CSRF_TRUSTED_ORIGINS = os.getenv("CSRF_TRUSTED_ORIGINS", "https://minha-app.onwolke.app").split(",")
 
 DATABASES = {
     "default": dj_database_url.config(default=os.getenv("DATABASE_URL"))
@@ -107,7 +107,10 @@ MIDDLEWARE = [
     # ... outros middlewares
 ]
 
-STATICFILES_STORAGE = "whitenoise.storage.CompressedManifestStaticFilesStorage"
+STORAGES = {
+    "default": {"BACKEND": "django.core.files.storage.FileSystemStorage"},
+    "staticfiles": {"BACKEND": "whitenoise.storage.CompressedManifestStaticFilesStorage"},
+}
 
 MEDIA_URL = "/media/"
 MEDIA_ROOT = os.path.join(BASE_DIR, "media")
@@ -120,8 +123,8 @@ Define no painel do wolke:
 - `DJANGO_SETTINGS_MODULE`
 - `SECRET_KEY`
 - `DEBUG` (usar `False` em produção)
-- `ALLOWED_HOSTS` (ex: `app.wolke.host`)
-- `CSRF_TRUSTED_ORIGINS` (ex: `https://app.wolke.host`)
+- `ALLOWED_HOSTS` (ex: `minha-app.onwolke.app`)
+- `CSRF_TRUSTED_ORIGINS` (ex: `https://minha-app.onwolke.app`)
 - `DATABASE_URL`
 - `REDIS_URL` (opcional, cache/Celery)
 
@@ -136,8 +139,8 @@ environ.Env.read_env()
 
 SECRET_KEY = env("SECRET_KEY")
 DEBUG = env.bool("DEBUG", default=False)
-ALLOWED_HOSTS = env.list("ALLOWED_HOSTS", default=["app.wolke.host"])
-CSRF_TRUSTED_ORIGINS = env.list("CSRF_TRUSTED_ORIGINS", default=["https://app.wolke.host"])
+ALLOWED_HOSTS = env.list("ALLOWED_HOSTS", default=["minha-app.onwolke.app"])
+CSRF_TRUSTED_ORIGINS = env.list("CSRF_TRUSTED_ORIGINS", default=["https://minha-app.onwolke.app"])
 DATABASES = {
     "default": env.db("DATABASE_URL")
 }
@@ -238,9 +241,9 @@ git push origin main
 
 ## Troubleshooting
 
-Consulta [troubleshooting.md](../troubleshooting.md) para erros comuns.
+Consulta [troubleshooting.md](troubleshooting.md) para erros comuns.
 
 ## Links Úteis
 
-- Wolke: https://wolke.host/apps/create
+- Wolke: https://www.wolke.co.mz/apps/create
 - Django Docs: https://docs.djangoproject.com/

@@ -4,13 +4,13 @@ Este guia cobre o setup inicial e a configuração básica para **qualquer** apl
 
 ## Pré‑requisitos
 
-- Conta no Wolke
+- Conta no Wolke ([como criar](conta.md))
 - Repositório Git com o projeto
 - Runtime compatível com a stack (Python/Node/Go/etc.)
 
 ## Criar a Aplicação no Wolke
 
-1. Acede ao painel: [https://wolke.host/apps/create](https://wolke.host/apps/create)
+1. Acede ao painel: [https://www.wolke.co.mz/apps/create](https://www.wolke.co.mz/apps/create)
 2. Cria uma nova aplicação.
 3. Seleciona **Deploy via Git**.
 4. Escolhe o repositório e a branch.
@@ -39,4 +39,4 @@ git push origin main
 
 ## Links Úteis
 
-- Wolke: [https://wolke.host/apps/create](https://wolke.host/apps/create)
+- Wolke: [https://www.wolke.co.mz/apps/create](https://www.wolke.co.mz/apps/create)

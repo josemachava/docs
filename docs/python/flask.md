@@ -2,7 +2,7 @@
 
 ## Overview
 
-Este guia descreve como fazer deploy de aplicações **Flask** no [**wolke**](https://wolke.host), incluindo configuração de ambiente, base de dados, estáticos, Gunicorn, migrações e boas práticas de produção.
+Este guia descreve como fazer deploy de aplicações **Flask** no [**wolke**](https://www.wolke.co.mz), incluindo configuração de ambiente, base de dados, estáticos, Gunicorn, migrações e boas práticas de produção.
 
 ## Sobre Flask
 
@@ -242,8 +242,8 @@ Para servir ficheiros da pasta `/static` de forma eficiente:
 
 ## Troubleshooting
 
-Consulta [Troubleshooting](../troubleshooting.md) para erros comuns.
+Consulta [Troubleshooting](troubleshooting.md) para erros comuns.
 
 ## Links Úteis
 
-- Wolke: [https://wolke.host/apps/create](https://wolke.host/apps/create)
+- Wolke: [https://www.wolke.co.mz/apps/create](https://www.wolke.co.mz/apps/create)
