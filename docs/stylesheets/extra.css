@@ -1,43 +1,89 @@
-/* docs/stylesheets/extra.css */
-
-/* 1. Customizing the Dark Header look on the right */
-/* This targets the top header/app bar */
-.md-header {
-    /* Ensure the top bar is dark */
-    background-color: white; 
+:root {
+  --wk-blue: #2f5bff;
+  --wk-blue-soft: #eef2ff;
+  --wk-ink: #0b1220;
+  --wk-muted: #56607a;
+  --wk-line: #e3e7f0;
+}
+[data-md-color-scheme="default"] {
+  --md-default-fg-color: var(--wk-ink);
+  --md-default-fg-color--light: var(--wk-muted);
+  --md-typeset-a-color: var(--wk-blue);
+  --md-accent-fg-color: var(--wk-blue);
+  --md-code-bg-color: #f5f7fc;
 }
 
-/* 2. Custom Button Style (for links like "Dashboard" or "Ask AI") */
-/* Applies a background to the last two links in the top navigation */
-/* Note: You may need to inspect your deployed site to fine-tune this selector */
-.md-header__title .md-header-nav__item:nth-last-child(-n+2) {
-    /* Style the buttons on the right of the header */
-    margin-left: 10px;
+/* Header */
+.md-grid { max-width: 76rem; }
+.md-header, .md-header--shadow { background: #fff; box-shadow: none; border-bottom: 1px solid var(--wk-line); }
+.md-header__inner { gap: .4rem; }
+.md-header .md-logo { display: flex !important; align-items: baseline; gap: .4rem; margin: .2rem .4rem; }
+.wk-logo { font-size: 1.15rem; font-weight: 800; letter-spacing: -.05em; color: var(--wk-ink); line-height: 1; }
+.wk-logo-tag { font-size: .7rem; font-weight: 500; color: var(--wk-blue); }
+.md-header__title { visibility: hidden; }
+.md-search__form { border: 1px solid var(--wk-line); border-radius: .3rem; background: #fff; }
+.wk-actions { display: flex; gap: .4rem; margin-left: .6rem; }
+.wk-btn { display: inline-block; padding: .4rem .8rem; border: 1px solid #cfd6e6; border-radius: .3rem; font-size: .7rem; font-weight: 600; line-height: 1.2; color: var(--wk-ink) !important; white-space: nowrap; }
+.wk-btn:hover, .wk-btn:focus-visible { border-color: var(--wk-blue); color: var(--wk-blue) !important; }
+.wk-btn--main { background: var(--wk-blue); border-color: var(--wk-blue); color: #fff !important; }
+.wk-btn--main:hover, .wk-btn--main:focus-visible { background: #1f45d8; color: #fff !important; }
+@media (max-width: 59.99em) { .wk-actions .wk-btn:first-child { display: none; } }
+@media (max-width: 30em) { .wk-actions { display: none; } }
+
+/* Sidebar */
+@media (min-width: 76.25em) {
+  .md-sidebar--primary { border-right: 1px solid var(--wk-line); }
+  .md-nav--primary .md-nav__item--section { margin: 0 0 1rem; }
+  .md-nav--primary .md-nav__item--section > .md-nav__link { color: var(--wk-ink); font-weight: 700; }
+  .md-nav--primary .md-nav__item .md-nav__item .md-nav__link { margin-top: 0; padding: .3rem .6rem; border-left: 2px solid transparent; }
+  .md-nav--primary .md-nav__item .md-nav__item .md-nav__link--active { background: var(--wk-blue-soft); border-left-color: var(--wk-blue); color: var(--wk-blue); font-weight: 600; }
 }
 
-.md-header__title .md-header-nav__item:last-child {
-    /* Style the main primary button (e.g., "Dashboard") */
-    /* Adjust these colors to match the screenshot's button */
-    background-color: #555; /* A dark gray/black background for the button */
-    border-radius: 4px;
-    padding: 0 10px; 
-}
+/* Content */
+.md-typeset { font-size: .78rem; line-height: 1.65; }
+.md-typeset h1 { font-size: 1.9rem; font-weight: 700; letter-spacing: -.035em; color: var(--wk-ink); }
+.md-typeset h2 { font-size: 1.25rem; font-weight: 650; letter-spacing: -.02em; margin-top: 2.2rem; }
+.md-typeset h3 { font-size: .95rem; font-weight: 650; }
+.md-typeset p img { display: block; border: 1px solid var(--wk-line); border-radius: .4rem; margin: 1rem 0; }
+.md-typeset table:not([class]) { border: 1px solid var(--wk-line); box-shadow: none; font-size: .7rem; }
+.md-typeset table:not([class]) th { background: #f7f9fd; min-width: 0; }
+.md-typeset .admonition, .md-typeset details { border-width: 1px; border-radius: .4rem; box-shadow: none; font-size: .72rem; }
 
-/* Make the links inside the dark buttons white/lighter */
-.md-header__title .md-header-nav__item:last-child a, 
-.md-header__title .md-header-nav__item:nth-last-child(2) a {
-    color: white !important;
-    font-weight: 500;
-}
+/* Home */
+.wk-title.wk-title { margin-bottom: .4rem; font-size: 2.3rem; }
+.wk-lead { font-size: 1rem; color: var(--wk-muted); }
+.wk-home { border: 1px solid var(--wk-line); border-radius: .5rem; overflow: hidden; margin-top: 1.4rem; }
+.wk-home h2 { margin: 0 0 .9rem !important; }
+.wk-hero { display: grid; grid-template-columns: 1.3fr 1fr; align-items: center; background: linear-gradient(90deg, #fff 40%, var(--wk-blue-soft)); }
+.wk-hero > div { padding: 2rem 1.6rem; }
+.wk-hero h2 { font-size: 1.4rem !important; margin-bottom: .3rem !important; }
+.wk-hero .wk-btn { margin: .3rem .3rem 0 0; padding: .6rem 1rem; }
+.wk-lines { width: 100%; }
+.wk-lines path { stroke: var(--wk-blue); stroke-opacity: .35; stroke-width: 1.5; }
+.wk-lines circle { fill: #fff; stroke: var(--wk-blue); stroke-width: 2; }
+.wk-lines text { fill: var(--wk-blue); font: 500 12px Inter, sans-serif; }
+.wk-sec { border-top: 1px solid var(--wk-line); padding: 1.6rem; }
+.wk-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 1.4rem; }
+.wk-card { display: grid; grid-template-columns: 2.2rem 1fr; gap: .8rem; }
+.wk-card h3, .wk-card p { margin: 0 !important; }
+.wk-card p { color: var(--wk-muted); }
+.wk-card ul { margin: .5rem 0 0 !important; padding: 0; list-style: none; }
+.wk-card li { margin: .25rem 0 !important; }
+.wk-ico { display: grid; place-items: center; width: 2.2rem; height: 2.2rem; border-radius: .4rem; background: var(--wk-blue); color: #fff; }
+.wk-ico svg { width: 1.2rem; }
+.wk-fw { display: grid; grid-template-columns: repeat(auto-fit, minmax(9rem, 1fr)); gap: .6rem; }
+.wk-fw a { display: flex; align-items: center; gap: .6rem; padding: .7rem; border: 1px solid var(--wk-line); border-radius: .4rem; color: var(--wk-ink); font-weight: 600; }
+.wk-fw a:hover, .wk-fw a:focus-visible { border-color: var(--wk-blue); color: var(--wk-blue); }
+.wk-fw b { min-width: 2rem; padding: .25rem .3rem; border-radius: .25rem; background: var(--wk-blue-soft); color: var(--wk-blue); font-size: .6rem; text-align: center; }
+@media (max-width: 45em) { .wk-hero { grid-template-columns: 1fr; } .wk-lines { display: none; } }
 
-/* 3. Purple Sidebar Accent (Adjusting line thickness) */
-/* The accent color (deep-purple) is already set, this makes the bar more prominent */
-.md-nav__link--active::before {
-    content: "";
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    left: 0;
-    width: 3px; /* Adjust thickness of the active purple bar */
-    background-color: var(--md-accent-fg-color);
+/* Light footer, tidy sidebar */
+@media (min-width: 76.25em) {
+  .md-sidebar--primary { border-right: 0; }
+  .md-nav--primary > .md-nav__title { display: none; }
+  .wk-fw { grid-template-columns: repeat(3, 1fr); }
 }
+.md-footer, .md-footer-meta { background: #fff; color: var(--wk-ink); }
+.md-footer { border-top: 1px solid var(--wk-line); }
+.md-footer__title { background: none; }
+.md-footer-meta.md-typeset a, .md-copyright { color: var(--wk-muted); }
