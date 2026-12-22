@@ -1,6 +1,6 @@
 # O teu primeiro deploy
 
-Liga um repositório do GitHub, escolhe um plano e o Wolke põe a tua aplicação online com um endereço `onwolke.app`.
+Conecta um repositório do GitHub, escolhe um plano e o Wolke põe a tua aplicação online com um endereço `onwolke.app`.
 
 ## Antes de começar
 
@@ -14,9 +14,9 @@ No painel, abre **Applications** e clica em **New Application**.
 
 ![Lista de aplicações com o botão New Application](img/apps.png){ width="981" loading="lazy" }
 
-## 2. Liga o repositório
+## 2. Conecta o repositório
 
-1. Se ainda não ligaste o GitHub, liga-o e autoriza o acesso aos teus repositórios. Quando estiver pronto, aparece **GitHub Connected**.
+1. Se ainda não conectaste o GitHub, conecta-o e autoriza o acesso aos teus repositórios. Quando estiver pronto, aparece **GitHub Connected**.
 2. Escolhe a tua conta ou organização na lista.
 3. Escreve o nome do repositório e selecciona-o nos resultados.
 
@@ -51,6 +51,6 @@ O Wolke detecta a linguagem e a framework a partir dos ficheiros do repositório
 
 ## Próximos passos
 
-- [Ligar um domínio próprio](dominios/ligar.md)
+- [Conectar um domínio próprio](dominios/conectar.md)
 - [Criar uma pipeline](pipelines/index.md) com desenvolvimento, staging e produção
 - [Convidar a tua equipa](equipa.md)

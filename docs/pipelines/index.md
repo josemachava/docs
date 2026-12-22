@@ -19,7 +19,7 @@ Development, Staging e Production têm uma aplicação cada.
 2. Escreve o nome em **Pipeline name**.
 3. Escolhe como começar:
     - **Connect Application**: usa uma aplicação que já tens.
-    - **Connect GitHub Repo**: liga um repositório e cria uma aplicação nova.
+    - **Connect GitHub Repo**: conecta um repositório e cria uma aplicação nova.
 4. Clica em **Create Pipeline**.
 
 ![Formulário Create Pipeline](../img/criar-pipeline.png){ width="745" loading="lazy" }

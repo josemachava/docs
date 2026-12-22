@@ -11,7 +11,7 @@ Tudo o que podes mudar numa aplicação está em **Settings**.
 | **Manual Deploy** | [Publicar agora](../deploys/index.md#deploy-manual) |
 | **Environment Variables** | Gerir [variáveis de ambiente](variaveis.md) |
 | **Pre-Deploy Command** | Definir o [comando antes do arranque](pre-deploy.md) |
-| **Domains** | [Ligar domínios próprios](../dominios/ligar.md) |
+| **Domains** | [Conectar domínios próprios](../dominios/conectar.md) |
 | **Delete application** | Apagar a aplicação |
 
 ## Mudar o nome

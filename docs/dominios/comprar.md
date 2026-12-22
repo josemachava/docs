@@ -32,15 +32,15 @@ O domínio aparece em **Domains** com o seu estado: **Active** quando o registo 
 
 ## 3. Usa o domínio
 
-[Liga-o a uma aplicação](ligar.md) ou [cria os teus registos DNS](dns.md).
+[Conecta-o a uma aplicação](conectar.md) ou [cria os teus registos DNS](dns.md).
 
 ## Renovar
 
 ![Página do domínio com a data de expiração e as definições](../img/dominio.png){ width="734" loading="lazy" }
 
-- **Auto-renew** renova o domínio antes de expirar. Mantém-no ligado e garante que há saldo na carteira.
+- **Auto-renew** renova o domínio antes de expirar. Mantém-no activo e garante que há saldo na carteira.
 - **Renew** acrescenta anos quando quiseres. Somam-se à data de expiração actual.
 
 ## Extensões .mz
 
-De momento não é possível comprar domínios `.mz` ou `.co.mz` no Wolke. Se já tens um, podes [ligá-lo à tua aplicação](ligar.md).
+De momento não é possível comprar domínios `.mz` ou `.co.mz` no Wolke. Se já tens um, podes [conectá-lo à tua aplicação](conectar.md).

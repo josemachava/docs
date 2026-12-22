@@ -1,4 +1,4 @@
-# Laravel
+# ![](../img/logos/laravel.svg){ .wk-logo-h1 } Laravel
 
 Publica uma aplicação Laravel no Wolke.
 
@@ -36,7 +36,7 @@ Com `LOG_CHANNEL=stderr`, os erros aparecem nos [logs do Wolke](../deploys/logs.
 
 ## Faz o deploy
 
-1. Clica em **New Application** e liga o repositório.
+1. Clica em **New Application** e conecta o repositório.
 2. Abre o **Raw editor** e cola as variáveis de ambiente.
 3. Em **Add Pre-Deploy Command**, escreve:
 
